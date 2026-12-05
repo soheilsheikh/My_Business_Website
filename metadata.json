@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Cybersecurity & Digital Solutions",
+  "description": "Corporate cybersecurity operations, penetration testing, threat intelligence, and custom web and software engineering solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

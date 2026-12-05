@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display), sans-serif;
+  }
+
+  body, p, input, select, textarea, button {
+    font-family: var(--font-sans), sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono), monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
