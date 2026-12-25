@@ -24,6 +24,7 @@ import ScopeCalculator from '@/components/ScopeCalculator';
 import CaseStudiesAndLeadership from '@/components/CaseStudiesAndLeadership';
 import InsightsBlog from '@/components/InsightsBlog';
 import ContactAndIncidentRouter from '@/components/ContactAndIncidentRouter';
+import WeatherStatus from '@/components/WeatherStatus';
 
 const STORAGE_KEY_BRAND = 'enterprise_cyber_brand_config_v1';
 
@@ -319,6 +320,9 @@ export default function EnterpriseCorporatePage() {
                     </a>
                   </div>
                 </div>
+
+                {/* Live Mumbai Operations Weather (server-cached WeatherAPI) */}
+                <WeatherStatus initialCity="Mumbai" />
 
                 {/* Live Brand Name & Domain Placeholder Customizer Box */}
                 <div className="rounded-xl bg-[#162740]/90 border border-slate-700/80 p-5">
